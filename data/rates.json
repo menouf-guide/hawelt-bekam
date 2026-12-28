@@ -1,7 +1,7 @@
 {
   "source": "https://open.er-api.com/v6/latest/USD",
-  "fetchedAt": "2026-12-28T09:46:00Z",
-  "sourceUpdatedAt": "2026-12-28T00:02:31Z",
+  "fetchedAt": "2026-12-28T21:22:35.215Z",
+  "sourceUpdatedAt": "2026-12-28T00:02:31.000Z",
   "base": "EGP",
   "rates": {
     "USD": 53.8815,
