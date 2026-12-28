@@ -1,4 +1,4 @@
-# Replace haweltbekam.com with the real domain after purchase (see README).
+# Update to the custom domain after purchase (see README).
 User-agent: *
 Allow: /
-Sitemap: https://haweltbekam.com/sitemap.xml
+Sitemap: https://menouf-guide.github.io/hawelt-bekam/sitemap.xml
