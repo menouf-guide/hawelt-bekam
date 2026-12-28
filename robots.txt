@@ -1,0 +1,4 @@
+# Replace haweltbekam.com with the real domain after purchase (see README).
+User-agent: *
+Allow: /
+Sitemap: https://haweltbekam.com/sitemap.xml
