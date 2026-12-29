@@ -1,15 +1,15 @@
 {
   "source": "https://open.er-api.com/v6/latest/USD",
-  "fetchedAt": "2026-12-28T21:22:35.215Z",
-  "sourceUpdatedAt": "2026-12-28T00:02:31.000Z",
+  "fetchedAt": "2026-12-29T04:08:00.046Z",
+  "sourceUpdatedAt": "2026-12-29T00:02:31.000Z",
   "base": "EGP",
   "rates": {
-    "USD": 53.8815,
-    "SAR": 14.3684,
-    "AED": 14.6716,
-    "KWD": 173.1228,
-    "QAR": 14.8026,
-    "EUR": 57.6439,
-    "GBP": 68.9017
+    "USD": 53.8818,
+    "SAR": 14.3685,
+    "AED": 14.6717,
+    "KWD": 172.5582,
+    "QAR": 14.8027,
+    "EUR": 57.5392,
+    "GBP": 68.8292
   }
 }
